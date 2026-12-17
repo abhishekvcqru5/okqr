@@ -1,0 +1,94 @@
+Act as a senior Flutter architect, Android native camera engineer, computer vision engineer and application security expert.
+
+Read the attached Secure_QR_Flutter_Android_Implementation_Guide.docx carefully from beginning to end. Treat this document as the primary technical specification.
+
+Develop a production-oriented Flutter Android application for Secure QR Authentication.
+
+### 1. Project Analysis
+- Review the existing project before making changes.
+- Understand every requirement mentioned in the attached document.
+- Create a complete implementation plan and development checklist.
+- Verify Flutter, Dart, Kotlin, Gradle and package compatibility.
+- Use stable and actively maintained dependencies.
+
+### 2. Application Architecture
+- Follow feature-first Clean Architecture with MVVM.
+- Use Provider and ChangeNotifier for state management.
+- Maintain proper separation between UI, business logic, repositories and services.
+- Follow SOLID principles and reusable coding practices.
+- Use Dio for API communication.
+
+### 3. Camera Implementation
+- Integrate native Android CameraX using Kotlin and Flutter platform channels where required.
+- Implement adaptive autofocus, zoom, flashlight, exposure and resolution management.
+- Detect available camera capabilities dynamically.
+- Support low-end, mid-range and flagship Android devices.
+- Do not assume that every device supports macro photography or 1 cm focusing.
+- Automatically guide users toward the optimal scanning distance.
+- Properly manage camera lifecycle, permissions, memory and background-to-foreground transitions.
+- Prevent camera freezing, black screens, crashes and resource leaks.
+
+### 4. QR and Security Pattern Detection
+- Use Google ML Kit for QR code detection.
+- Implement automatic security pattern localization.
+- Use OpenCV for image preprocessing, perspective correction, blur detection, glare detection and image-quality assessment.
+- Implement automatic capture only when sufficient image quality is achieved.
+- Implement the reference-based copy detection algorithm described in the document.
+- Use OCR for security marking recognition where applicable.
+- Never use OCR or QR content matching alone as proof of authenticity.
+
+### 5. Authentication
+Implement the following verification results:
+- Genuine Product
+- Suspected Counterfeit
+- Unknown Product
+- Insufficient Image Quality
+- Unsupported Camera Capability
+- Verification Failed
+
+Do not generate fake verification results, random confidence scores or hardcoded authentication responses.
+
+If genuine reference samples, backend APIs or proprietary SDKs are unavailable, clearly identify those dependencies and implement appropriate interfaces without pretending authentication is working.
+
+### 6. UI and UX
+Create a modern, premium, professional and minimal interface with:
+- Home screen
+- QR scanner
+- Close-up security scanner
+- Real-time scanning guidance
+- Authentication progress screen
+- Verification result screen
+- Scan history
+- Settings and help
+
+Ensure responsive layouts, smooth animations, accessibility and support for different Android screen sizes.
+
+### 7. Performance and Reliability
+- Prevent UI thread blocking.
+- Avoid unnecessary widget rebuilds.
+- Optimize camera frame processing.
+- Prevent duplicate scans and API requests.
+- Implement proper exception handling.
+- Handle network failures, timeouts and permission denial.
+- Optimize battery consumption and memory usage.
+
+### 8. Testing and Quality Assurance
+- Implement unit, widget and integration tests.
+- Test camera lifecycle and permission scenarios.
+- Validate compatibility across different Android versions and camera hardware.
+- Run Flutter analyze and resolve actionable warnings and errors.
+- Build a release APK and Android App Bundle.
+- Document all physical-device tests that remain necessary.
+- Do not claim device compatibility or authentication accuracy without actual testing.
+
+### 9. Development Rules
+- Follow the attached document throughout implementation.
+- Do not skip important requirements.
+- Do not use deprecated APIs without justification.
+- Do not introduce unnecessary dependencies.
+- Do not implement temporary workarounds as permanent solutions.
+- Keep the code scalable, maintainable, secure and properly documented.
+
+Start by auditing the project and preparing an implementation checklist. Then implement the application systematically, phase by phase, completing and validating each module before proceeding to the next.
+
+The final goal is a reliable, production-ready Android application with professional UI, robust camera handling and scientifically validated security label authentication.
